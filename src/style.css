@@ -1,0 +1,8 @@
+   body { text-align: center; font-family: sans-serif; margin-top: 5em; }
+    #quote-display { 
+      font-size: 1.5em; 
+      margin: 2em; 
+      height: 50px; /* 给一个固定高度防止页面跳动 */
+      color: #333;
+    }
+    button { font-size: 1em; padding: 10px 20px; cursor: pointer; }
